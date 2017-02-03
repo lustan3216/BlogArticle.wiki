@@ -15,5 +15,8 @@
 
 * SQL
     * [Mysql 匯出匯入資料用法](https://github.com/lustan3216/BlogArticle/wiki/Mysql--%E5%8C%AF%E5%87%BA%E5%8C%AF%E5%85%A5%E8%B3%87%E6%96%99%E7%94%A8%E6%B3%95)
+    * [SQL SHELL.SCIPT語法 讓所有table新增欄位和更新欄位](https://github.com/lustan3216/BlogArticle/wiki/SQL-SHELL.SCIPT%E8%AA%9E%E6%B3%95-%E8%AE%93%E6%89%80%E6%9C%89table%E6%96%B0%E5%A2%9E%E6%AC%84%E4%BD%8D%E5%92%8C%E6%9B%B4%E6%96%B0%E6%AC%84%E4%BD%8D)
+
+
 * Commend line
     * [Commend有時用到 指令 祕技](https://github.com/lustan3216/BlogArticle/wiki/Commend%E6%9C%89%E6%99%82%E7%94%A8%E5%88%B0-%E6%8C%87%E4%BB%A4-%E7%A5%95%E6%8A%80)
