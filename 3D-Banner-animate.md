@@ -1,9 +1,3 @@
-# 3D效果 - done
-
-寫到部落格去，這太多了，然後開連結到履歷上，讓人家知道3D Banner的效果你有能力自幹出來。
-
-## WG修改版
-
 曾使用過[Slider Revolution Responsive WordPress Slider Plugin](https://revolution.themepunch.com)
 - [demo影片](https://www.facebook.com/ru.yi.71/videos/vb.100001264099832/1176021675783291/?type=3&theater)
 
