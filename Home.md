@@ -20,7 +20,7 @@
     * [DCI 學習小祕技](https://github.com/lustan3216/BlogArticle/wiki/DCI-%E5%AD%B8%E7%BF%92%E5%B0%8F%E7%A5%95%E6%8A%80)
     * [Searchkick Elastic search 使用祕技](https://github.com/lustan3216/BlogArticle/wiki/Searchkick-Elastic-search-%E4%BD%BF%E7%94%A8%E7%A5%95%E6%8A%80)
 * Ruby
-
+    * [Ruby 讀書心得整理](https://github.com/lustan3216/BlogArticle/wiki/Ruby-%E8%AE%80%E6%9B%B8%E5%BF%83%E5%BE%97%E6%95%B4%E7%90%86)
 * SQL
     * [Mysql 匯出匯入資料用法](https://github.com/lustan3216/BlogArticle/wiki/Mysql--%E5%8C%AF%E5%87%BA%E5%8C%AF%E5%85%A5%E8%B3%87%E6%96%99%E7%94%A8%E6%B3%95)
     * [SQL SHELL.SCIPT語法 讓所有table新增欄位和更新欄位](https://github.com/lustan3216/BlogArticle/wiki/SQL-SHELL.SCIPT%E8%AA%9E%E6%B3%95-%E8%AE%93%E6%89%80%E6%9C%89table%E6%96%B0%E5%A2%9E%E6%AC%84%E4%BD%8D%E5%92%8C%E6%9B%B4%E6%96%B0%E6%AC%84%E4%BD%8D)
