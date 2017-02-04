@@ -2,9 +2,9 @@
 不記下來全部忘光光
 
 * 神器專區
-    * [Lulala手工製作的Library棒棒好物](https://github.com/lustan3216/Behavior-Bind-Media)
     * [嚇死你的RubyMine怎麼帶我向上飛](https://github.com/lustan3216/Behavior-Bind-Media)
 * CSS
+    * [私人手工製作的Library](https://github.com/lustan3216/Behavior-Bind-Media)
     * [CSS 文字溢出](https://github.com/lustan3216/BlogArticle/wiki/CSS-%E6%96%87%E5%AD%97%E6%BA%A2%E5%87%BA)
     * [RWD replace pull push trick](https://github.com/lustan3216/BlogArticle/wiki/RWD-replace-pull-push-trick)
     * [Display rated star by Font Awesome Scss](https://github.com/lustan3216/BlogArticle/wiki/Display-rated-star-by-Font-Awesome-scss)
