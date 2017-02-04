@@ -3,12 +3,14 @@
 
 * 神器專區
     * [嚇死你的RubyMine怎麼帶我向上飛](https://github.com/lustan3216/Behavior-Bind-Media)
+
 * CSS
     * [私人手工製作的Library](https://github.com/lustan3216/Behavior-Bind-Media)
     * [CSS 文字溢出](https://github.com/lustan3216/BlogArticle/wiki/CSS-%E6%96%87%E5%AD%97%E6%BA%A2%E5%87%BA)
     * [RWD replace pull push trick](https://github.com/lustan3216/BlogArticle/wiki/RWD-replace-pull-push-trick)
     * [Display rated star by Font Awesome Scss](https://github.com/lustan3216/BlogArticle/wiki/Display-rated-star-by-Font-Awesome-scss)
     * [Create Svg Icon](https://github.com/lustan3216/BlogArticle/wiki/Create-Svg-Icon)
+
 * JQuery/JS
     * [Modernizr 範例code](https://github.com/lustan3216/BlogArticle/wiki/Modernizr-%E7%AF%84%E4%BE%8Bcode)
     * [Change Svg path color](https://github.com/lustan3216/BlogArticle/wiki/Change-Svg-path-color)
@@ -19,6 +21,7 @@
     * [Parperclip default _url 的設定](https://github.com/lustan3216/BlogArticle/wiki/Parperclip-default-_url-%E7%9A%84%E8%A8%AD%E5%AE%9A)
     * [DCI 學習小祕技](https://github.com/lustan3216/BlogArticle/wiki/DCI-%E5%AD%B8%E7%BF%92%E5%B0%8F%E7%A5%95%E6%8A%80)
     * [Searchkick Elastic search 使用祕技](https://github.com/lustan3216/BlogArticle/wiki/Searchkick-Elastic-search-%E4%BD%BF%E7%94%A8%E7%A5%95%E6%8A%80)
+
 * Ruby
     * [Ruby 讀書心得整理](https://github.com/lustan3216/BlogArticle/wiki/Ruby-%E8%AE%80%E6%9B%B8%E5%BF%83%E5%BE%97%E6%95%B4%E7%90%86)
 * SQL
