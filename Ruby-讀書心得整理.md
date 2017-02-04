@@ -1,6 +1,6 @@
 
 
-###[Practical Object-Oriented Design in Ruby](http://www.poodr.com)：
+###[Practical Object-Oriented Design in Ruby](http://www.poodr.com)
 全部讀完
 
 1. 程式與程式之間要越鬆散越好，**如果耦合過多的話會造成程式碼上維護的困難與不方便**。
@@ -9,7 +9,7 @@
 4. 擁有鬆散的程式碼之後，可以把共同的區塊抽象層抽出製作Class類別，以及分辨什麼時候適合製作模組Module擴充方法。
 
 
-###[Rebuilding Rails](https://rebuilding-rails.com)：
+###[Rebuilding Rails](https://rebuilding-rails.com)
 讀到第六章     
 
 此書是參加週三Ruby讀書會時所閱讀的，每人會分別實作書本的其中一個章節。
@@ -19,7 +19,7 @@
 
 
 
-###[Unfuck A Monorail For Great Justice](http://gilesbowkett.blogspot.tw/2013/03/new-ebook-unfuck-monorail-for-great.html):
+###[Unfuck A Monorail For Great Justice](http://gilesbowkett.blogspot.tw/2013/03/new-ebook-unfuck-monorail-for-great.html)
 全部讀完 
     
 
@@ -32,7 +32,7 @@
 其中了解DCI架構之後，深深覺得目前自己撰寫的MVC架構是需要被改善的，因為真的像本書中有"臃腫"的感覺，正在研究如何配合OOP的方式實作在專案中。
 
 
-###[Effective Ruby: 48 Specific Ways to Write Better Ruby](https://www.amazon.com/Effective-Ruby-Specific-Software-Development/dp/0133846970)：
+###[Effective Ruby: 48 Specific Ways to Write Better Ruby](https://www.amazon.com/Effective-Ruby-Specific-Software-Development/dp/0133846970)
 讀到第五章
 
 介紹很多Ruby語法上的特性，近似的語法下該用什麼語法和技巧解決才能達到最佳的效果極效能。其中以Hash預設值章節最印象深刻，因為對專案的實用性很高，其中Hash的預設值使用上也暗藏了陷阱，了解這些陷阱的由來與解決方式，已能實際運用於開發中的專案。
