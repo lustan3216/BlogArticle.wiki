@@ -6,14 +6,14 @@
   <div class='col-sm-6'>BBB</div>
 </div>
 ```
-此時平板以上 會顯示 AAA在左 BBB在右
+此時平板以上 會顯示 AAA在「左」 BBB在「右」
 
 手機時 會顯示 AAA在「上」 BBB在「下」
 
 ***
 如果想要
 
-此時平板以上 會顯示 AAA在左 BBB在右
+此時平板以上 會顯示 AAA在「左」 BBB在「右」
 
 手機時 會顯示 AAA在「下」 BBB在「上」
 
