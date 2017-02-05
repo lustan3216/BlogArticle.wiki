@@ -1,9 +1,9 @@
 此處是我的人生小筆記
 不記下來全部忘光光
 
-
-[嚇死你的RubyMine怎麼帶我向上飛 分享它如何解省我的時間](https://medium.com/@et3216/rubymine-%E5%B8%B6%E6%88%91%E5%90%91%E4%B8%8A%E9%A3%9B-8478c30af49c#.909qxa3cc)
-* [私人手工製作的Library內含可彈性的控制RWD且大量省Code的觀念](https://github.com/lustan3216/Behavior-Bind-Media)
+* 用心好文專區
+    * [嚇死你的RubyMine怎麼帶我向上飛 分享它如何解省我的時間](https://medium.com/@et3216/rubymine-%E5%B8%B6%E6%88%91%E5%90%91%E4%B8%8A%E9%A3%9B-8478c30af49c#.909qxa3cc)
+    * [私人手工製作的Library內含可彈性的控制RWD且大量省Code的觀念](https://github.com/lustan3216/Behavior-Bind-Media)
 
 * CSS
     * [CSS 文字溢出](https://github.com/lustan3216/BlogArticle/wiki/CSS-%E6%96%87%E5%AD%97%E6%BA%A2%E5%87%BA)
