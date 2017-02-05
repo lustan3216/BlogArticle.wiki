@@ -11,13 +11,6 @@
     * [Display rated star by Font Awesome Scss](https://github.com/lustan3216/BlogArticle/wiki/Display-rated-star-by-Font-Awesome-scss)
     * [Create Svg Icon](https://github.com/lustan3216/BlogArticle/wiki/Create-Svg-Icon)
 
-* JQuery/JS
-    * [前端好用 套件](https://github.com/lustan3216/BlogArticle/wiki/%E5%89%8D%E7%AB%AF%E5%A5%BD%E7%94%A8-%E5%A5%97%E4%BB%B6)
-    * [JS偵測 物件出現在 viewprot](https://github.com/lustan3216/BlogArticle/wiki/JS%E5%81%B5%E6%B8%AC--%E7%89%A9%E4%BB%B6%E5%87%BA%E7%8F%BE%E5%9C%A8-viewprot)
-    * [3D Banner animate](https://github.com/lustan3216/BlogArticle/wiki/3D-Banner-animate)
-    * [Modernizr 範例code](https://github.com/lustan3216/BlogArticle/wiki/Modernizr-%E7%AF%84%E4%BE%8Bcode)
-    * [Change Svg path color](https://github.com/lustan3216/BlogArticle/wiki/Change-Svg-path-color)
-
 * Rails
     * [Parperclip default _url 的設定](https://github.com/lustan3216/BlogArticle/wiki/Parperclip-default-_url-%E7%9A%84%E8%A8%AD%E5%AE%9A)
     * [DCI 學習小祕技](https://github.com/lustan3216/BlogArticle/wiki/DCI-%E5%AD%B8%E7%BF%92%E5%B0%8F%E7%A5%95%E6%8A%80)
@@ -31,6 +24,13 @@
 
 * Server
     * [設定SSL Https & HSTS](https://github.com/lustan3216/BlogArticle/wiki/%E8%A8%AD%E5%AE%9ASSL-Https-&-HSTS)
+
+* JQuery/JS
+    * [前端好用 套件](https://github.com/lustan3216/BlogArticle/wiki/%E5%89%8D%E7%AB%AF%E5%A5%BD%E7%94%A8-%E5%A5%97%E4%BB%B6)
+    * [JS偵測 物件出現在 viewprot](https://github.com/lustan3216/BlogArticle/wiki/JS%E5%81%B5%E6%B8%AC--%E7%89%A9%E4%BB%B6%E5%87%BA%E7%8F%BE%E5%9C%A8-viewprot)
+    * [3D Banner animate](https://github.com/lustan3216/BlogArticle/wiki/3D-Banner-animate)
+    * [Modernizr 範例code](https://github.com/lustan3216/BlogArticle/wiki/Modernizr-%E7%AF%84%E4%BE%8Bcode)
+    * [Change Svg path color](https://github.com/lustan3216/BlogArticle/wiki/Change-Svg-path-color)
 
 * Commend line
     * [Commend有時用到 指令 祕技](https://github.com/lustan3216/BlogArticle/wiki/Commend%E6%9C%89%E6%99%82%E7%94%A8%E5%88%B0-%E6%8C%87%E4%BB%A4-%E7%A5%95%E6%8A%80)
