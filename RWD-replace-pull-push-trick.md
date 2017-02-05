@@ -7,12 +7,16 @@
 </div>
 ```
 此時平板以上 會顯示 AAA在左 BBB在右
+
 手機時 會顯示 AAA在「上」 BBB在「下」
 
 ***
 如果想要
+
 此時平板以上 會顯示 AAA在左 BBB在右
+
 手機時 會顯示 AAA在「下」 BBB在「上」
+
 則變成以下即可
 ```html
 <div class='row reorder-xs'>
