@@ -1,6 +1,9 @@
 使用方式
+
 把@mixin share_icon($color)中的<svg></svg>這段全部換成你要的。
+
 再把fill後面的色碼改成 fill="#{$color}"
+
 這樣就可以直接用$color對這個Svg改顏色了
 
 ```css
