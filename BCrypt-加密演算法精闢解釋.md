@@ -5,7 +5,8 @@
 當你的密碼 123456 加密之後的hash變成 xxxxxx ，當你下次要登入時再輸入 123456 ，他就會再加密一次看密碼欄位會不會是 xxxxxx 相同與否，這樣叫做單向加密。
 
 #BCrypt 加密計算很慢？
-```$2a$(2 chars work cost)$(22 chars salt 隨機的鹽含符號)(31 chars hash 加密的hash含符號)
+```
+$2a$(2 chars work cost)$(22 chars salt 隨機的鹽含符號)(31 chars hash 加密的hash含符號)
 BCrypt 總共60個字含符號
 ```
 
