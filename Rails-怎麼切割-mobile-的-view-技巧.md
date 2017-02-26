@@ -14,7 +14,8 @@ request.user_agent =~ /Mobile|webOS|Android) && (request.user_agent !~ /iPad/
 * [此網站文中不建議用更改format的做法，因為會造成很多模板要做無謂的更改
 這篇不建議用上面 把一個domain 變成 m.example.com 這種方式，因為當你用手機傳網址給用電腦的人看時，也會是看到手機的](http://scottwb.com/blog/2012/02/23/a-better-way-to-add-mobile-pages-to-a-rails-site/)
 
-建議用
+以下做法是上面這篇文章的建議
+
 ```ruby
 def check_for_mobile
   session[:mobile_override] = params[:mobile] if params[:mobile]
