@@ -38,6 +38,7 @@ Work	Time (Seconds)
 ```
 所以當加密的時間越長，電腦算的速度就越慢，你想要越安全`cost`數字就越大，這樣駭客破解就要以5、10年計算相對花費的成本就越高，但為了考慮使用者體驗和server的資源消耗上，所以數字必須設定適當的數字。
 
+#BCrypt 怎麼組成的？
 ```
 $2a$(2 chars work cost)$(22 chars salt 隨機的鹽含符號)(31 chars hash 加密的hash含符號)
 ```
