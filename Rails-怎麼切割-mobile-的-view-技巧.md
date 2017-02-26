@@ -7,11 +7,11 @@
 request.user_agent =~ /Mobile|webOS|Android) && (request.user_agent !~ /iPad/
 #=> "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36"
 ```
-[此網站可以辨識瀏覽器的資訊](http://detectmobilebrowsers.com/)
+* [此網站可以辨識瀏覽器的資訊](http://detectmobilebrowsers.com/)
 
-[這個網站是建議新增子網域 m. 開頭，如果是手機版就導去 m.開頭的手機版網頁](https://ernie.io/2011/01/05/mobile-devices-and-rails-maintaining-your-sanity/)
+* [此網站是建議新增子網域 m. 開頭，如果是手機版就導去 m.開頭的手機版網頁](https://ernie.io/2011/01/05/mobile-devices-and-rails-maintaining-your-sanity/)
 
-[文中不建議用更改format的做法，因為會造成很多模板要做無謂的更改
+* [此網站文中不建議用更改format的做法，因為會造成很多模板要做無謂的更改
 這篇不建議用上面 把一個domain 變成 m.example.com 這種方式，因為當你用手機傳網址給用電腦的人看時，也會是看到手機的](http://scottwb.com/blog/2012/02/23/a-better-way-to-add-mobile-pages-to-a-rails-site/)
 
 建議用
