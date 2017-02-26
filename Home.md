@@ -15,6 +15,7 @@
     * [Parperclip default _url 的設定](https://github.com/lustan3216/BlogArticle/wiki/Parperclip-default-_url-%E7%9A%84%E8%A8%AD%E5%AE%9A)
     * [DCI 學習小祕技](https://github.com/lustan3216/BlogArticle/wiki/DCI-%E5%AD%B8%E7%BF%92%E5%B0%8F%E7%A5%95%E6%8A%80)
     * [Searchkick Elastic search 使用祕技](https://github.com/lustan3216/BlogArticle/wiki/Searchkick-Elastic-search-%E4%BD%BF%E7%94%A8%E7%A5%95%E6%8A%80)
+    * [Rails 怎麼切割 mobile/computer view 技巧](https://github.com/lustan3216/BlogArticle/wiki/Rails-%E6%80%8E%E9%BA%BC%E5%88%87%E5%89%B2-mobile-%E7%9A%84-view-%E6%8A%80%E5%B7%A7)
 
 * Ruby
     * [Ruby 讀書心得整理](https://github.com/lustan3216/BlogArticle/wiki/Ruby-%E8%AE%80%E6%9B%B8%E5%BF%83%E5%BE%97%E6%95%B4%E7%90%86)
