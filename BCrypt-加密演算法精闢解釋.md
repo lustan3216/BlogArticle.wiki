@@ -5,7 +5,7 @@
 當你的密碼 123456 加密之後的hash變成 xxxxxx ，當你下次要登入時再輸入 123456 ，他就會再加密一次看密碼欄位會不會是 xxxxxx 相同與否，這樣叫做單向加密。
 
 #BCrypt 總共60個字含符號
-`$2a$(2 chars work cost)$(22 chars salt 隨機的鹽)(31 chars hash 加密的hash)`
+`$2a$(2 chars work cost)$(22 chars salt 隨機的鹽含符號)(31 chars hash 加密的hash含符號)`
 
 因應現在的電腦的 GPU、CPU 跑太快，那到底有多快呢？AMD的繪圖卡`Radeon HD 5770`只要一秒鐘就能破解五個字元，夾帶數字與大小寫的密碼，夠驚人吧？連七位數的密碼讓GPU算都只要17分鐘多一點，再更頂級的一塊顯示卡每秒80億次的速度，這樣你可想而知你的密碼有多麽脆弱，如果你想要更快知道複雜密碼那就用更多更好的 GPU 就可以更快破解密碼。
 
@@ -38,7 +38,7 @@ Work	Time (Seconds)
 
 `BCrypt`加密方式就是配合`cost`參數，再隨機的產生`salt`對密碼加密，加密完成之後就會直接接再`salt`的後面變成一組60字源的`Hash`。
 
-假設密碼為`12345678、cost = 11`
+假設`password = 12345678 、 cost = 11`
 
 這樣會先隨機產生一組`salt`= `EvgzzV0AGkKwv3bEiYKx4O`
 
