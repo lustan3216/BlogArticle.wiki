@@ -1,3 +1,6 @@
+最下面的網站推薦的作法不錯，實作如何切割手機版的頁面，沒有RWD的時候可以用
+但是沒解決我想要切割Web view與 Native Web view(app 混成)的做法
+
 可以拿到瀏覽器的資訊，可以用這個來判斷是不是手機
 ```ruby
 request.user_agent =~ /Mobile|webOS|Android) && (request.user_agent !~ /iPad/
@@ -5,20 +8,17 @@ request.user_agent =~ /Mobile|webOS|Android) && (request.user_agent !~ /iPad/
 ```
 [此網站可以辨識瀏覽器的資訊](http://detectmobilebrowsers.com/)
 
-http://railscasts.com/episodes/199-mobile-devices
+[這個網站是建議新增子網域 m. 開頭，如果是手機版就導去 m.開頭的手機版網頁](https://ernie.io/2011/01/05/mobile-devices-and-rails-maintaining-your-sanity/)
 
-https://ernie.io/2011/01/05/mobile-devices-and-rails-maintaining-your-sanity/
-這個網站是 建一個subdomain 變成 m.example.com 只要偵測是手機瀏覽器就轉去 m 開頭的網域
+[文中不建議用更改format的做法，因為會造成很多模板要做無謂的更改
+這篇不建議用上面 把一個domain 變成 m.example.com 這種方式，因為當你用手機傳網址給用電腦的人看時，也會是看到手機的](http://scottwb.com/blog/2012/02/23/a-better-way-to-add-mobile-pages-to-a-rails-site/)
 
-http://scottwb.com/blog/2012/02/23/a-better-way-to-add-mobile-pages-to-a-rails-site/
-文中不建議用更改format的做法，因為會造成很多模板要做無謂的更改
-這篇不建議用上面 把一個domain 變成 m.example.com 這種方式，因為當你用手機傳網址給用電腦的人看時，也會是看到手機的
 建議用
 ```ruby
 def check_for_mobile
   session[:mobile_override] = params[:mobile] if params[:mobile]
 end
-#此方法可以強迫變更是不是手機版
+#此方法可以強迫變更是不是手機版，特殊情況可以用
 
 def mobile_device?
   if session[:mobile_override]
