@@ -28,7 +28,7 @@ person group應該要被訓練成可以被辨識的
 4. 如果多張臉或是被東西擋住也會被視為error
 5. 被指定的方筐如果不是從face detect來的話不保證資料正確性
 
-## Facelist 裡面的資料都不會過期，可以用Find Similar 查找相似臉。
+Facelist 裡面的資料都不會過期，可以用Find Similar 查找相似臉。
 常用於查找慶祝會，朋友群，家庭群組
 face group have a maximum of 1000 faces
 
